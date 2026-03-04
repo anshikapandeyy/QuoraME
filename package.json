@@ -1,5 +1,5 @@
 {
-  "name": "restclass",
+  "name": "quora-clone-app",
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
@@ -18,5 +18,5 @@
     "method-override": "^3.0.0",
     "uuid": "^11.1.0"
   },
-  "description": ""
+  "description": "A RESTful Quora-style post creation and management app built with Express, EJS, and Node.js"
 }
