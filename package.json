@@ -1,10 +1,10 @@
 {
   "name": "quora-clone-app",
   "version": "1.0.0",
-  "main": "index.js",
+  "main": "app.js",
   "scripts": {
-    "start": "node index.js",
-    "dev": "nodemon index.js"
+    "start": "node app.js",
+    "dev": "nodemon app.js"
   },
   "keywords": [],
   "author": "",
@@ -13,10 +13,23 @@
     "nodemon": "^3.1.10"
   },
   "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^17.3.1",
     "ejs": "^3.1.10",
-    "express": "^5.1.0",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
     "method-override": "^3.0.0",
+    "mongoose": "^9.2.4",
     "uuid": "^11.1.0"
   },
-  "description": "A RESTful Quora-style post creation and management app built with Express, EJS, and Node.js"
+  "description": "A RESTful Quora-style post creation and management app built with Express, EJS, and Node.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anshikapandeyy/quora-posts.git"
+  },
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/anshikapandeyy/quora-posts/issues"
+  },
+  "homepage": "https://github.com/anshikapandeyy/quora-posts#readme"
 }

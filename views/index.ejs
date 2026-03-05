@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Posts</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Quora Posts</h1>
+
+    <% if(posts.length === 0){ %>
+      <p style="text-align:center; color:#777;">No posts yet. Create one!</p>
+    <% } %>
+
+    <% for(let post of posts){ %>
+      <div class="post-card">
+        <span class="post-id-badge">ID: <%= post.id %></span>
+        <h3>@<%= post.username %></h3>
+        <p><%= post.content %></p>
+        <div class="post-actions">
+          <a href="/posts/<%= post.id %>" class="btn">View</a>
+          <a href="/posts/<%= post.id %>/edit" class="btn">Edit</a>
+          <form method="post" action="/posts/<%= post.id %>?_method=DELETE" style="display:inline;">
+            <button type="submit">Delete</button>
+          </form>
+        </div>
+      </div>
+    <% } %>
+
+    <div class="create-post-link">
+      <a href="/posts/new" class="btn">Create New Post</a>
+    </div>
+  </div>
+</body>
+</html>

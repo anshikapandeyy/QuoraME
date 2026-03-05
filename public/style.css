@@ -1,0 +1,140 @@
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    background: linear-gradient(135deg, #e2e8f0, #f6f7f9);
+}
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+h1, h2 {
+    text-align: center;
+    color: #111;
+    margin-bottom: 25px;
+}
+
+.post-card {
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    padding: 22px 25px;
+    margin-bottom: 20px;
+    transition: transform 0.25s, box-shadow 0.25s;
+    position: relative;
+}
+
+.post-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.post-card h3 {
+    margin: 0 0 8px 0;
+    color: #0077cc;
+    font-size: 18px;
+}
+
+.post-card p {
+    margin: 0 0 10px 0;
+    color: #555;
+    line-height: 1.6;
+}
+
+.post-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+a, button {
+    text-decoration: none;
+    font-weight: 500;
+}
+
+button, .btn {
+    padding: 10px 22px;
+    font-size: 14px;
+    color: #fff;
+    background: linear-gradient(135deg, #0077cc, #005fa3);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.25s ease-in-out;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.12);
+}
+
+button:hover, .btn:hover {
+    background: linear-gradient(135deg, #005fa3, #003f70);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+button:active, .btn:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.10);
+}
+
+button:focus, .btn:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(0,119,204,0.4);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input[type="text"], textarea {
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    width: 100%;
+    resize: vertical;
+    outline: none;
+    transition: border 0.25s, box-shadow 0.25s;
+}
+
+input[type="text"]:focus, textarea:focus {
+    border: 1px solid #0077cc;
+    box-shadow: 0 0 8px rgba(0,119,204,0.15);
+}
+
+.edit-form, .create-form {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    margin: 25px auto;
+}
+
+.create-post-link {
+    text-align: center;
+    margin-top: 25px;
+    font-weight: 500;
+}
+
+.post-id-badge {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 12px;
+    background-color: #e2e8f0;
+    color: #555;
+    padding: 3px 8px;
+    border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+    .post-actions {
+        flex-direction: column;
+        gap: 8px;
+    }
+}
